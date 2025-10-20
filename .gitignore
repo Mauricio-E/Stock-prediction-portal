@@ -1,5 +1,5 @@
-# Logs
-logs
+# LOGS
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,33 +7,50 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Build y dependencias
-node_modules
-dist
-dist-ssr
+# NODE/REACT
+node_modules/
+dist/
+dist-ssr/
 *.local
 
-# Python / Django / DRF
+# PYTHON / DJANGO
 __pycache__/
 *.py[cod]
-*.sqlite3
+*.pyo
+*.pyd
+*.egg-info/
 *.db
+*.sqlite3
+
+# VENV / ENV
+venv/
+.venv/
+env/
+.env/
 .env
+
+# DJANGO LOCAL
 backend-drf/.env
 backend-drf/db.sqlite3
 backend-drf/**/__pycache__/
-venv/
-.env/
-*.egg-info/
+db.sqlite3
 
-# Jupyter Notebooks
+# MEDIA (no versionar)
+media/
+media/plots/
+
+# MIGRACIONES caché
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# JUPYTER
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
-# Editor / SO
+# EDITOR / OS
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 Thumbs.db
 *.suo
@@ -41,7 +58,9 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
-
-# OS / OneDrive
 ~$*
 *.tmp
+
+# WINDOWS / ONEDRIVE
+OneDriveTemp/
+desktop.ini
